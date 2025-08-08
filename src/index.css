@@ -1,0 +1,37 @@
+.hero-container {
+  background-color: #ffffff;
+}
+
+.hero-content {
+  margin-top: 40px;
+}
+
+.hero-image-wrapper {
+  max-width: 350px;
+}
+
+.hero-image {
+  border-radius: 50%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.rating-badge {
+  top: 50%;
+  left: 100%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 50px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-weight: bold;
+  color: #ff9900;
+}
+
+.see-all-card {
+  border: 2px dashed #a4d4b4;
+  background-color: #f9f9f9;
+}
+.bi-facebook{
+  width: 100px;
+  height: 100px;
+}
